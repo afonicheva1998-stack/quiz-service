@@ -1,5 +1,21 @@
-# Default ignored files
-/shelf/
-/workspace.xml
-# Editor-based HTTP Client requests
-/httpRequests/
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# DB
+quiz.db
+test_*.db
+
+# Env
+venv/
+.venv/
+.env
+
+# Logs
+*.log
